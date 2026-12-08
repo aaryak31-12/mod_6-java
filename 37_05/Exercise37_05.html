@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculate Loan Payment</title>
+</head>
+<body>
+    <h3>Compute Loan Payment</h3>
+
+    <!-- sending the users input to the servlet using GET -->
+    <form action="Exercise37_05" method="get">
+
+        <!-- getting the loan amount from the user -->
+        Loan Amount:
+        <input type="text" name="loanAmount"><br>
+
+        <!-- getting the annual interest rate -->
+        Annual Interest Rate:
+        <input type="text" name="annualInterestRate"><br>
+
+        <!-- getting the number of years for the loan -->
+        Number of Years:
+        <input type="text" name="numberOfYears"><br><br>
+
+        <!-- submitting the form to calculate the payments -->
+        <input type="submit" value="Compute Loan Payment">
+
+        <!-- resetting the input fields -->
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
